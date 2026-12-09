@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programs — TechBridge</title>
+<meta name="description" content="Explore TechBridge's two practical learning programs — Data Analytics and Web Development — and see the skills each one builds toward the 30-day internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap">
+    <a class="nav__brand" href="index.html#top" aria-label="TechBridge home">
+      <img src="images/logo-light.png" alt="TechBridge">
+    </a>
+
+    <ul class="nav__links" id="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li class="nav__dropdown">
+        <details>
+          <summary>Programs</summary>
+          <ul class="nav__dropdown-menu">
+            <li><a href="#data-analytics">Data Analytics</a></li>
+            <li><a href="#web-development">Web Development</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="index.html#internship">Internship</a></li>
+      <li><a href="index.html#apply">Apply</a></li>
+      <li class="nav__dropdown">
+        <details>
+          <summary>Connect</summary>
+          <ul class="nav__dropdown-menu">
+            <li><a href="index.html#community">Community</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </details>
+      </li>
+    </ul>
+
+    <a class="btn btn-primary nav__cta magnetic" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" target="_blank" rel="noopener">Apply now</a>
+
+    <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+      <svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1 1h18M1 7h18M1 13h18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- OVERVIEW HERO -->
+  <section class="hero spotlight hero--simple">
+    <div class="wrap">
+      <p class="hero__eyebrow">TechBridge Programs</p>
+      <h1>Two practical paths into tech</h1>
+      <p class="hero__sub hero__sub--wide">Both TechBridge programs are hands-on by design. Instead of watching lessons, you work on real structured tasks, the same kind of practical work the <a href="index.html#internship">30-day internship</a> builds on. Pick the track that matches where you want to go.</p>
+    </div>
+  </section>
+
+  <!-- QUICK DIFFERENTIATION -->
+  <section id="overview" class="diff-strip">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Which track is yours?</h2>
+        <p>Both programs lead to the same internship they just get you there through different work.</p>
+      </div>
+
+      <div class="diff-grid">
+        <a href="#data-analytics" class="diff-card diff-card--pumpkin reveal">
+          <span class="diff-card__label">Data Analytics</span>
+          <span class="diff-card__arrow" aria-hidden="true">→</span>
+          <span class="diff-card__desc">Working with data and extracting insights.</span>
+        </a>
+        <a href="#web-development" class="diff-card diff-card--jungle reveal" style="--reveal-delay: 120ms;">
+          <span class="diff-card__label">Web Development</span>
+          <span class="diff-card__arrow" aria-hidden="true">→</span>
+          <span class="diff-card__desc">Designing and building websites and web applications.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA ANALYTICS -->
+  <section id="data-analytics" class="program-detail">
+    <div class="wrap program-detail__inner">
+      <div class="program-detail__badge program-detail__badge--pumpkin tilt reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true">
+          <g fill="none" stroke="#cc5c12" stroke-width="2.5" stroke-linecap="round">
+            <path d="M10 44 V30 M22 44 V20 M34 44 V26 M46 44 V14"/>
+            <path d="M6 44 H50" stroke="#163d2f" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="reveal" style="--reveal-delay: 100ms;">
+        <p class="program-detail__eyebrow program-detail__eyebrow--pumpkin">Program 01</p>
+        <h2 class="program-detail__title">Data Analytics</h2>
+        <p class="program-detail__who">For learners who want to work with data and extract insights.</p>
+        <p class="program-detail__desc">This track introduces practical data analysis from the ground up reading and cleaning real data, querying it, and turning it into something a business can actually act on. It's the same hands-on approach the rest of TechBridge uses: fewer slides, more working with real numbers.</p>
+
+        <h3 class="program-detail__skills-label">Skills you'll build</h3>
+        <ul class="skill-chip-list">
+          <li class="skill-chip skill-chip--pumpkin">Spreadsheet analysis</li>
+          <li class="skill-chip skill-chip--pumpkin">Data cleaning</li>
+          <li class="skill-chip skill-chip--pumpkin">SQL</li>
+          <li class="skill-chip skill-chip--pumpkin">Data visualization</li>
+          <li class="skill-chip skill-chip--pumpkin">Business-focused analysis</li>
+        </ul>
+
+        <div class="program-detail__actions">
+          <a class="btn btn-primary btn-primary--pumpkin magnetic" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" target="_blank" rel="noopener">Apply for this track</a>
+          <a class="program-detail__back" href="#overview">Compare both programs ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEB DEVELOPMENT -->
+  <section id="web-development" class="program-detail program-detail--alt">
+    <div class="wrap program-detail__inner program-detail__inner--reverse">
+      <div class="reveal" style="--reveal-delay: 100ms;">
+        <p class="program-detail__eyebrow program-detail__eyebrow--jungle">Program 02</p>
+        <h2 class="program-detail__title">Web Development</h2>
+        <p class="program-detail__who">For learners who want to design and build websites and web applications.</p>
+        <p class="program-detail__desc">This track introduces practical web development, structuring pages, styling them, and making them interactive, then managing that work the way real teams do. You'll go from a blank file to a working project you can show.</p>
+
+        <h3 class="program-detail__skills-label">Skills you'll build</h3>
+        <ul class="skill-chip-list">
+          <li class="skill-chip skill-chip--jungle">HTML</li>
+          <li class="skill-chip skill-chip--jungle">CSS</li>
+          <li class="skill-chip skill-chip--jungle">JavaScript</li>
+          <li class="skill-chip skill-chip--jungle">Git / GitHub</li>
+          <li class="skill-chip skill-chip--jungle">Building web projects</li>
+        </ul>
+
+        <div class="program-detail__actions">
+          <a class="btn btn-primary magnetic" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" target="_blank" rel="noopener">Apply for this track</a>
+          <a class="program-detail__back" href="#overview">Compare both programs ↑</a>
+        </div>
+      </div>
+
+      <div class="program-detail__badge program-detail__badge--jungle tilt reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true">
+          <g fill="none" stroke="#167a60" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 18 L8 28 L19 38"/>
+            <path d="M37 18 L48 28 L37 38"/>
+            <path d="M31 14 L25 42"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="final-cta">
+    <div class="wrap final-cta__inner reveal">
+      <div>
+        <h2>Ready to start?</h2>
+        <p>Both tracks lead into the same 30-day practical internship, apply once you've picked yours.</p>
+      </div>
+      <div class="final-cta__actions">
+        <a class="btn btn-primary magnetic" href="https://forms.gle/8EbdSy5ttGfLZfjv5?utm_source=chatgpt.com" target="_blank" rel="noopener">Apply for TechBridge Internship</a>
+        <a class="final-cta__home" href="index.html#top">← Back to homepage</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="images/logo-light.png" alt="TechBridge">
+        <p>Bridging Learning to Real-World Experience. A Baselink Services Limited initiative.</p>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#internship">Internship</a></li>
+            <li><a href="index.html#apply">Apply</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="https://chat.whatsapp.com/FqpBvYS4oaK32cXDxc8JIS?utm_source=chatgpt.com" target="_blank" rel="noopener">WhatsApp community</a></li>
+            <li><a href="https://www.linkedin.com/company/techbridge-services/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/p/Baselink-Services-100066771475783/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="mailto:techbridgebaslink@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 Baselink Services Limited. All rights reserved.</span>
+      <span>TechBridge Programs</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
